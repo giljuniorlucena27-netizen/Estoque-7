@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101a13">
+<meta name="description" content="Central de gestão Monkey: clientes, estoque, vendas e financeiro.">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<title>Monkey • Gestão Integrada</title>
+<script src="./core.js" defer></script>
+<script src="./ui.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a href="#dashboard" class="brand" aria-label="Monkey Gestão"><span class="brand-mark" aria-hidden="true">M</span><span>MONKEY<span class="brand-sub">GESTÃO INTEGRADA</span></span></a>
+<nav id="nav" aria-label="Navegação principal"></nav>
+<div class="side-bottom"><span class="signal"></span><span id="local-status">Dados neste dispositivo</span></div>
+</aside>
+<main class="main" id="main-content">
+<header class="top-bar">
+<div><span id="crumb" class="crumb">VISÃO GERAL</span><h1 id="page-title">Painel</h1></div>
+<div class="header-actions"><span id="current-date" class="date-label"></span><button type="button" class="primary" data-action="new-sale"><span aria-hidden="true">+</span> Registrar venda</button></div>
+</header>
+<section id="view" aria-live="polite"></section>
+<footer class="footer"><span>Monkey Gestão Integrada</span><span>Armazenamento local · Backup disponível</span></footer>
+</main>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="icon-button" id="dialog-close" aria-label="Fechar">×</button></div><div id="dialog-body"></div></dialog>
+<div role="status" aria-live="polite" id="toast"></div>
+<noscript>Ative o JavaScript para utilizar o sistema.</noscript>
+</body>
+</html>
